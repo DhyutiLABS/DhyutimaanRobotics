@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+title: "DhyutimaanRobotics: An Autoresearch Skill Bundle for Robotics and AI in Robotics"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - family-names: "Rahul"
+    affiliation: "DhyutiLABS"
+repository-code: "https://github.com/DhyutiLABS/DhyutimaanRobotics"
+abstract: >-
+  DhyutimaanRobotics is an autoresearch skill bundle for robotics and AI-in-robotics,
+  built as a family member of the Dhyutimaan family under DhyutiLABS. It scaffolds
+  end-to-end robot learning research pipelines as agentic Claude skills: literature
+  survey, problem specification, code scaffolding, and adversarial analysis. The
+  bundle wraps existing robotics frameworks (LeRobot, Isaac Lab, MuJoCo MJX,
+  ManiSkill, robomimic, MARLlib, Crazyswarm2) rather than reimplementing them, and
+  enforces three non-negotiable methodological commitments: falsifiable hypotheses,
+  mandatory reference / OOD evaluation protocols, and adversarial post-hoc analysis.
+keywords:
+  - robotics
+  - robot-learning
+  - imitation-learning
+  - reinforcement-learning
+  - vision-language-action
+  - sim-to-real
+  - sensor-modelling
+  - swarm-robotics
+  - multi-agent-rl
+  - autoresearch
+  - claude-skills
+  - dhyutimaan
+license: MIT
+version: 0.1.0
+date-released: "2026-06-02"
